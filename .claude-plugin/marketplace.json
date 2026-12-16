@@ -1,6 +1,6 @@
 {
   "name": "local-mods",
-  "owner": { "name": "local" },
+  "owner": { "name": "neeetman" },
   "plugins": [
     {
       "name": "token-meter",
