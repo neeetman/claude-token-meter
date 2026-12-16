@@ -1,0 +1,6 @@
+{
+  "name": "token-meter",
+  "version": "0.1.0",
+  "description": "Live tok/s, time to first token, cache hits and token totals in a band above the prompt and a detail pane",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "local-mods",
+  "owner": { "name": "local" },
+  "plugins": [
+    {
+      "name": "token-meter",
+      "source": "./token-meter",
+      "description": "Live tok/s, time to first token, cache hits and token totals in a band above the prompt and a detail pane"
+    }
+  ]
+}
